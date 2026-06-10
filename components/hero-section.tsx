@@ -47,7 +47,7 @@ export function HeroSection() {
       <a
         href="#metodologia"
         aria-label="Rolar para baixo"
-        className="absolute bottom-[30px] left-1/2 z-20 -translate-x-1/2 animate-bounce text-white"
+        className="absolute bottom-[30px] left-1/2 z-20 hidden -translate-x-1/2 animate-bounce text-white md:block"
       >
         <ArrowDown className="h-8 w-8" />
       </a>
